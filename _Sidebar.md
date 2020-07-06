@@ -1,6 +1,6 @@
 # HOME
 
-* Home Page
+* [Home Page](https://github.com/Ticass/HowToSalesForce/wiki)
 
 ## Setting Up Your WorkSpace
 
