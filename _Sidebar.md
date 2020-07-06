@@ -1,3 +1,7 @@
-# MENU
+# Setting Up Your WorkSpace
 
-* [Setting up your environment (Windows)]()
+* [Windows](https://github.com/Ticass/HowToSalesForce/wiki/Windows-Install)
+
+* [Linux]()
+
+* [Mac os]()
