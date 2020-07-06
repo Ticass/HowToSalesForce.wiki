@@ -7,11 +7,11 @@
 
 * run "brew install nodejs"
 
-[![Image from Gyazo](https://i.gyazo.com/6333710f21b599fe1e644e7905ec11c8.gif)](https://gyazo.com/6333710f21b599fe1e644e7905ec11c8)
+[![Image from Gyazo](https://i.gyazo.com/ad2b8d1c83cb215512b4c83ec1e2bc92.gif)](https://gyazo.com/ad2b8d1c83cb215512b4c83ec1e2bc92)
 
 * run "brew install nvm"
 
-[![Image from Gyazo](https://i.gyazo.com/76ffb2b72f7d836a2144945ee9208b73.gif)](https://gyazo.com/76ffb2b72f7d836a2144945ee9208b73)
+[![Image from Gyazo](https://i.gyazo.com/8f3dca97fdf2b3dbe2cba28a5d065576.gif)](https://gyazo.com/8f3dca97fdf2b3dbe2cba28a5d065576)
 
 * run "nvm install 6.17.1"
 
@@ -36,7 +36,7 @@
 
 
 ## ECLIPSE IDE AND UX STUDIO PLUGIN
-* [install JDK 8](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+* [install JDK 8](https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html)
 
 * [Download the latest version of Eclipse](https://www.eclipse.org/)
 
