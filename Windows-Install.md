@@ -29,7 +29,7 @@
 
 ### Build your tools
 
-* navigate to the source code of your Salesforce project then run the following commands:
+* navigate to the source code of your Salesforce project then run the following commands in a terminal:
 
 * npm install
 
