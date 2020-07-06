@@ -28,13 +28,13 @@
 
 * Restart your terminal
 
-### Build tools
+### Build your tools
+
+* navigate to the source code of your Salesforce project then run the following commands:
+
 * npm install
 
-* npm run watch or gulp develop for local Development
-
-* npm run build or gulp for Production release
-
+* npm run build
 
 ## ECLIPSE IDE AND UX STUDIO PLUGIN
 * [install JDK 8](https://docs.oracle.com/javase/8/docs/technotes/guides/install/mac_jdk.html)
