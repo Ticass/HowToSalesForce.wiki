@@ -2,6 +2,6 @@
 
 * [Windows](https://github.com/Ticass/HowToSalesForce/wiki/Windows-Install)
 
-* [Linux]()
+* [Linux](https://github.com/Ticass/HowToSalesForce/wiki/Linux-install)
 
 * [Mac os]()
