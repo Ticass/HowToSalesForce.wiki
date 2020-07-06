@@ -4,4 +4,4 @@
 
 * [Linux](https://github.com/Ticass/HowToSalesForce/wiki/Linux-install)
 
-* [Mac os]()
+* [Mac os](https://github.com/Ticass/HowToSalesForce/wiki/Mac-Osx-Install)
