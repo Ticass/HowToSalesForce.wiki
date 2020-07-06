@@ -1,3 +1,11 @@
 # Welcome to the HowToSalesForce wiki!
 
-* In this wiki you will find everything you need to know about Sales Force and How to use it
+![logo](https://developer.salesforce.com/resources2/platform-resources/platform.png)
+
+### Setting up your workspace
+
+* [Windows]()
+
+* [Linux]()
+
+* [Mac]()
