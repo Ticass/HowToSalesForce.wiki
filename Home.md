@@ -2,10 +2,10 @@
 
 ![logo](https://developer.salesforce.com/resources2/platform-resources/platform.png)
 
-### Setting up your workspace
+### Setting up your WorkSpace
 
-* [Windows]()
+* [Windows](https://github.com/Ticass/HowToSalesForce/wiki/Windows-Install)
 
-* [Linux]()
+* [Linux](https://github.com/Ticass/HowToSalesForce/wiki/Linux-install)
 
-* [Mac]()
+* [Mac os](https://github.com/Ticass/HowToSalesForce/wiki/Mac-Osx-Install)
