@@ -1,5 +1,5 @@
 # WINDOWS INSTALLATION
 
-* [Eclipse]()
+* [Eclipse](https://github.com/Ticass/HowToSalesForce/wiki/Eclipse-Windows)
 
-* [Visual Studio Code]()
+* [Visual Studio Code](https://github.com/Ticass/HowToSalesForce/wiki/vsc-Windows)
