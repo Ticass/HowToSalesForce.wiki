@@ -1,5 +1,5 @@
 ## Linux Install
 
-* [Eclipse]()
+* [Eclipse](https://github.com/Ticass/HowToSalesForce/wiki/eclipse-linux)
 
-* [Visual Studio Code]()
+* [Visual Studio Code](https://github.com/Ticass/HowToSalesForce/wiki/vsc-linux)
